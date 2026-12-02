@@ -5,7 +5,7 @@
 */
 {
   // elements to filter
-  const elementSelector = ".card, .citation, .post-excerpt, .outreach-item";
+  const elementSelector = ".card, .citation, .post-excerpt, .outreach-item, .presentation-item";
   // search box element
   const searchBoxSelector = ".search-box";
   // results info box element

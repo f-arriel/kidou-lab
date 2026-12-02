@@ -1,5 +1,164 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- title: "\u690D\u7269\u306E\u74B0\u5883\u30B7\u30B0\u30CA\u30EB\u5FDC\u7B54\u907A\
+    \u4F1D\u5B50\u306E\u89E3\u6790"
+  authors:
+  - "\u6728\u85E4\u65B0\u4E00\u90CE"
+  publisher: "\u907A\u4F1D\u5B50\u767A\u73FE\u7814\u7A76\u6CD5\u3001\u5B66\u4F1A\u51FA\
+    \u7248\u30BB\u30F3\u30BF\u30FC"
+  date: '2000-03-10'
+  type: book
+  link: ''
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- title: "\u30BF\u30F3\u30D1\u30AF\u8CEA\u767A\u73FE\u7CFB\u30FC\u5927\u8178\u83CC"
+  authors:
+  - "\u6728\u85E4\u65B0\u4E00\u90CE"
+  publisher: "\u907A\u4F1D\u5B50\u767A\u73FE\u7814\u7A76\u6CD5\u3001\u5B66\u4F1A\u51FA\
+    \u7248\u30BB\u30F3\u30BF\u30FC"
+  date: '2000-03-10'
+  type: book
+  link: ''
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- title: "\u907A\u4F1D\u5B50\u767A\u73FE\u7CFB\u306E\u30B3\u30F3\u30D4\u30E5\u30FC\
+    \u30BF\u30FC\u89E3\u6790"
+  authors:
+  - "\u6728\u85E4\u65B0\u4E00\u90CE"
+  publisher: "\u907A\u4F1D\u5B50\u767A\u73FE\u7814\u7A76\u6CD5\u3001\u5B66\u4F1A\u51FA\
+    \u7248\u30BB\u30F3\u30BF\u30FC"
+  date: '2000-03-10'
+  type: book
+  link: ''
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- title: "\u30DA\u30D7\u30C1\u30C9\u9396\u4F38\u9577\u56E0\u5B50EF-1\u03B1\u3067\u307F\
+    \u305F\u771F\u6838\u751F\u7269\u306E\u9032\u5316\u3068\u5206\u985E"
+  authors:
+  - "\u6728\u85E4\u65B0\u4E00\u90CE"
+  publisher: "\u7D30\u80DE\u80B2\u7A2E\u5B9F\u9A13\u65BD\u8A2D\u30D5\u30A9\u30FC\u30E9\
+    \u30E0"
+  date: '1996-03-31'
+  type: article
+  link: 'No.7:  28-33.'
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- title: "\u30AA\u30AA\u30E0\u30AE\u306E\u5BD2\u51B7\u5FDC\u7B54\u3068\u82B1\u82BD\
+    \u5F62\u6210\u6A5F\u69CB"
+  authors:
+  - "\u6728\u85E4\u65B0\u4E00\u90CE"
+  publisher: "\u7D30\u80DE\u80B2\u7A2E\u5B9F\u9A13\u65BD\u8A2D\u30D5\u30A9\u30FC\u30E9\
+    \u30E0"
+  date: '1997-03-31'
+  type: article
+  link: 'No.8:  5-7.'
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- title: "\u6625\u5316\u5236\u5FA1\u56E0\u5B50VRN2\u306E\u6D3B\u6027\u5316\u3092\u5236\
+    \u5FA1\u3059\u308B\u56E0\u5B50\u306E\u5358\u96E2\u30FB\u540C\u5B9A"
+  authors:
+  - "\u6728\u85E4\u65B0\u4E00\u90CE"
+  publisher: "\u5927\u5B66\u6D3B\u6027\u5316\u7D4C\u8CBB\u7814\u7A76\u6210\u679C\u5831\
+    \u544A\u66F8"
+  date: '2004-03-31'
+  type: article
+  link: 167-170.
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- title: "\u690D\u7269\u306E\u4F4E\u6E29\u8010\u6027\u7814\u7A76\u301C\u30AA\u30AA\
+    \u30E0\u30AE\u304C\u4F4E\u6E29\u306B\u8010\u3048\u308B\u3057\u304F\u307F\u3092\
+    \u89E3\u304D\u660E\u304B\u3059\u301C"
+  authors:
+  - "\u6728\u85E4\u65B0\u4E00\u90CE"
+  publisher: "\u7814\u7A76\u73FE\u5834\u767A\u3000\u4E2D\u90E8\u7D4C\u6E08\u65B0\u805E"
+  date: '2019-08-14'
+  type: article
+  link: ''
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- title: A 23kDa barley protein is up-regulated by sugars  at various developmental
+    stages.
+  authors:
+  - Oikawa, A and Kidou, S.
+  publisher: Proceedings of 10th International Congress of SABRAO Tsukuba
+  date: '2005-12-10'
+  type: paper
+  link: ''
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- title: Molecular mechanism underlying unstable inheritance of morphological changes
+    in transgenic tobacco plants expressing Arabidopsis small GTP-binding proteins.
+  authors:
+  - Uchimiya, H., Anai, T., Kidou, S., Fujii, N., Ueda, T. and Aspuria, E. T.
+  publisher: Proceedings of the US-Japanease joint meeting on Modification of Gene
+    Expression  and Non-Mendelian Inheritance.
+  date: '1995-12-10'
+  type: paper
+  link: ''
+  image: ''
+  plugin: sources.py
+  file: sources-manual.yaml
+- id: 10.1271/kagakutoseibutsu.62.365
+  title: "\u4F4E\u6E29\u306B\u66DD\u3055\u308C\u305F\u30AA\u30AA\u30E0\u30AE\u306E\
+    \u6839\u3067\u767A\u73FE\u3059\u308B\u8B0E\u591A\u304D\u907A\u4F1D\u5B50&lt;i&gt;CISP&lt;/i&gt;"
+  authors:
+  - Shin-ichiro KIDOU
+  publisher: KAGAKU TO SEIBUTSU
+  date: '2024-08-01'
+  link: https://doi.org/hchb7h
+  type: ''
+  image: ''
+  plugin: sources.py
+  file: sources-cms.yaml
+- id: 10.1016/j.envexpbot.2019.05.009
+  title: Barley cold-induced CISP proteins contribute to the accumulation of heavy
+    metals in roots
+  authors:
+  - Mengchao Ying
+  - Hiroshi Yasuda
+  - Satoru Kobayashi
+  - Nobuhiko Sakurai
+  - Shin-ichiro Kidou
+  publisher: Environmental and Experimental Botany
+  date: '2019-09-01'
+  link: https://doi.org/hchb7j
+  type: ''
+  image: ''
+  plugin: sources.py
+  file: sources-cms.yaml
+- id: 10.1007/s10725-019-00487-1
+  title: PHD type zinc finger protein PFP represses flowering by modulating FLC expression
+    in Arabidopsis thaliana
+  authors:
+  - Yuri Yokoyama
+  - Satoru Kobayashi
+  - Shin-ichiro Kidou
+  publisher: Plant Growth Regulation
+  date: '2019-03-18'
+  link: https://doi.org/g43bsq
+  type: ''
+  image: ''
+  plugin: sources.py
+  file: sources-cms.yaml
+- id: 10.1271/kagakutoseibutsu.46.597
+  title: ''
+  authors:
+  - Shin-ichiro KIDOU
+  publisher: KAGAKU TO SEIBUTSU
+  date: '2008-01-01'
+  link: https://doi.org/dfc2g7
+  type: ''
+  image: ''
+  plugin: sources.py
+  file: sources.yaml
 - id: 10.1016/j.plgene.2026.100610
   title: Functional analysis of cold stress responsive barley CISP genes in transgenic
     rice
@@ -216,17 +375,6 @@
   link: https://doi.org/d6cvgd
   plugin: sources.py
   file: sources.yaml
-- id: 10.1271/kagakutoseibutsu.46.597
-  title: ''
-  authors:
-  - Shin-ichiro KIDOU
-  publisher: KAGAKU TO SEIBUTSU
-  date: '2008-01-01'
-  link: https://doi.org/dfc2g7
-  plugin: sources.py
-  file: sources-cms.yaml
-  type: ''
-  image: ''
 - id: 10.1007/s00438-007-0250-0
   title: "Constitutive expression of two apple (Malus\_\xD7\_domestica Borkh.) homolog\
     \ genes of LIKE HETEROCHROMATIN PROTEIN1 affects flowering time and whole-plant\
@@ -478,55 +626,3 @@
   link: https://doi.org/bnrtbc
   plugin: sources.py
   file: sources.yaml
-- title: "\u8AD6\u6587\u4F8B"
-  authors:
-  - "\u6728\u85E4\u65B0\u4E00\u90CE"
-  publisher: ''
-  date: '2026-12-02'
-  type: paper
-  link: ''
-  image: ''
-  plugin: sources.py
-  file: sources-manual.yaml
-- id: 10.1271/kagakutoseibutsu.62.365
-  title: "\u4F4E\u6E29\u306B\u66DD\u3055\u308C\u305F\u30AA\u30AA\u30E0\u30AE\u306E\
-    \u6839\u3067\u767A\u73FE\u3059\u308B\u8B0E\u591A\u304D\u907A\u4F1D\u5B50&lt;i&gt;CISP&lt;/i&gt;"
-  authors:
-  - Shin-ichiro KIDOU
-  publisher: KAGAKU TO SEIBUTSU
-  date: '2024-08-01'
-  link: https://doi.org/hchb7h
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.1016/j.envexpbot.2019.05.009
-  title: Barley cold-induced CISP proteins contribute to the accumulation of heavy
-    metals in roots
-  authors:
-  - Mengchao Ying
-  - Hiroshi Yasuda
-  - Satoru Kobayashi
-  - Nobuhiko Sakurai
-  - Shin-ichiro Kidou
-  publisher: Environmental and Experimental Botany
-  date: '2019-09-01'
-  link: https://doi.org/hchb7j
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.1007/s10725-019-00487-1
-  title: PHD type zinc finger protein PFP represses flowering by modulating FLC expression
-    in Arabidopsis thaliana
-  authors:
-  - Yuri Yokoyama
-  - Satoru Kobayashi
-  - Shin-ichiro Kidou
-  publisher: Plant Growth Regulation
-  date: '2019-03-18'
-  link: https://doi.org/g43bsq
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml

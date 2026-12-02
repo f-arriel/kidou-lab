@@ -9,9 +9,9 @@ nav:
 
 {% include section.html %}
 
-以下のリストは、DOIから自動生成された研究業績です。検索ボックスを利用して、キーワードで論文を絞り込むことができます。
+木藤研究室の研究業績一覧です。DOIが登録されている論文は自動で情報が取得され、DOIのない論文（紀要・報告書など）は手入力で加えられています。いずれも同じ年別リストに表示されます。検索ボックスでキーワード検索ができます。
 <br>
-*The following list of publications is automatically generated. You can use the search box to filter papers by keywords.*
+*Publications from the Kidou Laboratory. Papers with a DOI are retrieved automatically; those without one (bulletins, reports) are entered by hand. Both appear together in the same list by year. Use the search box to filter by keyword.*
 <br><br>
 
 {% include search-box.html %}

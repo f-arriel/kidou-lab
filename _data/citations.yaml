@@ -478,6 +478,17 @@
   link: https://doi.org/bnrtbc
   plugin: sources.py
   file: sources.yaml
+- title: "\u30AA\u30AA\u30E0\u30AE\u4F4E\u6E29\u8A98\u5C0E\u6027\u30BF\u30F3\u30D1\
+    \u30AF\u8CEA\u306E\u751F\u5316\u5B66\u7684\u89E3\u6790"
+  authors:
+  - "\u6728\u85E4 \u65B0\u4E00\u90CE"
+  - "\u52A0\u85E4 \u592A\u4E00"
+  publisher: "\u540D\u53E4\u5C4B\u5E02\u7ACB\u5927\u5B66\u7D00\u8981"
+  date: '2015-03-31'
+  type: paper
+  link: ''
+  plugin: sources.py
+  file: sources-manual.yaml
 - id: 10.1046/j.1365-313X.1992.t01-1-00999.x.
   title: Molecular characterization of cDNA encoding for adenylate kinase of rice
     ( <i>Oryza sativa</i> L.)

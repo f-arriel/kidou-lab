@@ -1,0 +1,172 @@
+.presentations {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.presentation-item {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 0 22px;
+  padding: 18px 10px;
+  border-top: 1px solid var(--light-gray);
+  border-left: 2px solid transparent;
+  transition: border-color var(--transition);
+}
+
+.presentation-item:last-child {
+  border-bottom: 1px solid var(--light-gray);
+}
+
+.presentation-item:hover {
+  border-left-color: var(--primary);
+}
+
+.presentation-date {
+  font-family: var(--code);
+  line-height: 1.25;
+  text-align: center;
+}
+
+.presentation-year {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: var(--bold);
+}
+
+.presentation-day {
+  display: block;
+  color: var(--primary);
+  font-size: 1.05rem;
+  font-weight: var(--bold);
+}
+
+.presentation-main {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.presentation-title {
+  margin: 0 !important;
+  font-size: 1.05rem !important;
+  font-weight: var(--semi-bold);
+  line-height: 1.4;
+  text-align: left;
+}
+
+.presentation-authors {
+  color: var(--dark-gray);
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+.presentation-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+
+.presentation-conference {
+  font-weight: var(--semi-bold);
+}
+
+.presentation-location::before {
+  content: "\f3c5";
+  margin-right: 4px;
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+.presentation-scope {
+  padding: 2px 8px;
+  border: 1px solid var(--light-gray);
+  border-radius: 999px;
+  font-family: var(--heading);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.presentation-scope[data-scope=scope-international] {
+  border-color: var(--primary);
+  background: var(--secondary);
+  color: var(--primary);
+}
+
+.tag.presentation-format {
+  margin: 0;
+  padding: 2px 8px;
+  border: 1px solid var(--light-gray);
+  border-radius: 999px;
+  background: none;
+  color: var(--primary);
+  font-family: var(--heading);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.tag.presentation-format:hover,
+.tag.presentation-format[data-active] {
+  border-color: var(--primary);
+  background: var(--secondary);
+}
+
+.presentation-award {
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: var(--semi-bold);
+}
+
+.presentation-text {
+  color: var(--dark-gray);
+  font-size: 0.88rem;
+  line-height: var(--spacing);
+}
+
+.presentation-text p {
+  margin: 0 0 6px 0;
+  text-align: left;
+}
+
+.presentation-link {
+  font-size: 0.85rem;
+}
+
+.presentation-filter {
+  gap: 8px;
+  margin: 14px 0 0 0;
+}
+
+.presentation-filter .tag {
+  font-size: 0.85rem;
+}
+
+.presentation-filter-years {
+  margin-bottom: 24px;
+}
+
+.presentation-filter-years .tag {
+  font-family: var(--code);
+}
+
+@media (max-width: 700px) {
+  .presentation-item {
+    grid-template-columns: 56px 1fr;
+    gap: 0 14px;
+    padding: 16px 6px;
+  }
+  .presentation-title {
+    font-size: 1rem !important;
+  }
+}
+
+/*# sourceMappingURL=presentations.css.map */

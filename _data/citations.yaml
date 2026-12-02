@@ -488,170 +488,19 @@
   image: ''
   plugin: sources.py
   file: sources-manual.yaml
-- id: 10.1046/j.1365-313X.1992.t01-1-00999.x.
-  title: Molecular characterization of cDNA encoding for adenylate kinase of rice
-    ( <i>Oryza sativa</i> L.)
+- id: 10.1271/kagakutoseibutsu.62.365
+  title: "\u4F4E\u6E29\u306B\u66DD\u3055\u308C\u305F\u30AA\u30AA\u30E0\u30AE\u306E\
+    \u6839\u3067\u767A\u73FE\u3059\u308B\u8B0E\u591A\u304D\u907A\u4F1D\u5B50&lt;i&gt;CISP&lt;/i&gt;"
   authors:
-  - Maki Kawai
-  - "Shin\u2010ichiro Kidou"
-  - Atsushi Kato
-  - Hirofumi Uchimiya
-  publisher: The Plant Journal
-  date: '1992-11-01'
-  link: https://doi.org/10.1046/j.1365-313x.1992.t01-1-00999.x.
+  - Shin-ichiro KIDOU
+  publisher: KAGAKU TO SEIBUTSU
+  date: '2024-08-01'
+  link: https://doi.org/hchb7h
   type: ''
   image: ''
   plugin: sources.py
   file: sources-cms.yaml
-- id: 10.1111/j.1365-313X.1992.01005.x
-  title: Random sequencing of cDNA libraries reveals a variety of expressed genes
-    in cultured cells of rice (<i>Oryza sativa</i> L.)
-  authors:
-  - Hirofumi Uchimiya
-  - "Shin\u2010ichiro Kidou"
-  - Tetsuo Shimazaki
-  - Satoshi Aotsuka
-  - Susumu Takamatsu
-  - Ritsuko Nishi
-  - Hiroshi Hashimoto
-  - Yuko Matsubayashi
-  - Naomi Kidou
-  - Masaaki Umeda
-  - Atsushi Kato
-  publisher: The Plant Journal
-  date: '1992-11-01'
-  link: https://doi.org/d7q4wz
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.1007/BF00039631
-  title: Isolation and characterization of a rice cDNA similar to the bovine brain-specific
-    14-3-3 protein gene
-  authors:
-  - Shin-ichiro Kidou
-  - Masaaki Umeda
-  - Atsushi Kato
-  - Hirofumi Uchimiya
-  publisher: Plant Molecular Biology
-  date: '1993-01-01'
-  link: https://doi.org/b9tfbr
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.1007/BF00039004
-  title: Isolation and characterization of a rice cDNA which encodes a ubiquitin protein
-    and a 52 amino acid extension protein
-  authors:
-  - Ritsuko Nishi
-  - Hiroshi Hashimoto
-  - Shin-ichiro Kidou
-  - Hirofumi Uchimiya
-  - Atsushi Kato
-  publisher: Plant Molecular Biology
-  date: '1993-04-01'
-  link: https://doi.org/cbczwr
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.1016/0167-4781(93)90043-D
-  title: The primary structure of two proteins from the large ribosomal subunit of
-    rice
-  authors:
-  - Ritsuko Nishi
-  - Shin-ichiro Kidou
-  - Hirofumi Uchimiya
-  - Atsushi Kato
-  publisher: Biochimica et Biophysica Acta (BBA) - Gene Structure and Expression
-  date: '1993-10-01'
-  link: https://doi.org/csv65r
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.1016/0167-4781(93)90201-N
-  title: Isolation and characterization of a rice cDNA which encodes the eukaryotic
-    initiation factor 4A
-  authors:
-  - Ritsuko Nishi
-  - Shin-ichiro Kidou
-  - Hirofumi Uchimiya
-  - Atsushi Kato
-  publisher: Biochimica et Biophysica Acta (BBA) - Gene Structure and Expression
-  date: '1993-09-01'
-  link: https://doi.org/bkfbcr
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.1007/BF00024123
-  title: Isolation and characterization of a rice cDNA similar to the S-phase-specific
-    cyc07 gene
-  authors:
-  - Shin-ichiro Kidou
-  - Masaaki Umeda
-  - Tomohiko Tsuge
-  - Atsushi Kato
-  - Hirofumi Uchimiya
-  publisher: Plant Molecular Biology
-  date: '1994-02-01'
-  link: https://doi.org/ctjhxm
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.21273/JASHS.125.4.398
-  title: Expression Pattern of Homologues of Floral Meristem Identity Genes LFY and
-    AP1 during Flower Development in Apple
-  authors:
-  - Nobuhiro Kotoda
-  - Masato Wada
-  - Sadao Komori
-  - Shin-ichiro Kidou
-  - Kazuyuki Abe
-  - Tetsuo Masuda
-  - Junichi Soejima
-  publisher: Journal of the American Society for Horticultural Science
-  date: '2000-07-01'
-  link: https://doi.org/gtd45k
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 10.1002/9780470750025.ch22
-  title: Enhancing Primary Raw Materials for Biofuels
-  authors:
-  - Takahisa Hayashi
-  - Rumi Kaida
-  - Nobutaka Mitsuda
-  - "Masaru Ohme\u2010Takagi"
-  - Nobuyuki Nishikubo
-  - "Shin\u2010ichiro Kidou"
-  - Kouki Yoshida
-  publisher: Biomass to Biofuels
-  date: '2010-01-12'
-  link: https://doi.org/d9dnsf
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: 'doi: 10.1007/s10725-019-00487-1'
-  title: PHD type zinc finger protein PFP represses flowering by modulating FLC expression
-    in Arabidopsis thaliana
-  authors:
-  - Yuri Yokoyama
-  - Satoru Kobayashi
-  - Shin-ichiro Kidou
-  publisher: Plant Growth Regulation
-  date: '2019-05-01'
-  link: https://doi.org/ 10.1007/s10725-019-00487-1
-  type: ''
-  image: ''
-  plugin: sources.py
-  file: sources-cms.yaml
-- id: doi:10.1016/j.envexpbot.2019.05.009
+- id: 10.1016/j.envexpbot.2019.05.009
   title: Barley cold-induced CISP proteins contribute to the accumulation of heavy
     metals in roots
   authors:
@@ -667,17 +516,16 @@
   image: ''
   plugin: sources.py
   file: sources-cms.yaml
-- id: 'doi: 10.1271/kagakutoseibutsu.62.365'
-  title: "\u4F4E\u6E29\u306B\u66DD\u3055\u308C\u305F\u30AA\u30AA\u30E0\u30AE\u306E\
-    \u6839\u3067\u767A\u73FE\u3059\u308B\u8B0E\u591A\u304D\u907A\u4F1D\u5B50<i>CISP</i>:\
-    \ <i>CISP</i>\u907A\u4F1D\u5B50\u304C\u30B3\u30FC\u30C9\u3059\u308B\u4F4E\u5206\
-    \u5B50\u5869\u57FA\u6027\u30BF\u30F3\u30D1\u30AF\u8CEA\u306E\u7279\u5FB4\u3068\
-    \u63A8\u5B9A\u6A5F\u80FD"
+- id: 10.1007/s10725-019-00487-1
+  title: PHD type zinc finger protein PFP represses flowering by modulating FLC expression
+    in Arabidopsis thaliana
   authors:
+  - Yuri Yokoyama
+  - Satoru Kobayashi
   - Shin-ichiro Kidou
-  publisher: KAGAKU TO SEIBUTSU
-  date: '2024-08-01'
-  link: https://doi.org/ 10.1271/kagakutoseibutsu.62.365
+  publisher: Plant Growth Regulation
+  date: '2019-03-18'
+  link: https://doi.org/g43bsq
   type: ''
   image: ''
   plugin: sources.py

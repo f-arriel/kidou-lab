@@ -1,7 +1,7 @@
 ---
 title: お知らせ / News
 nav:
-  order: 5
+  order: 6
   tooltip: 
 ---
 

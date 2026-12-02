@@ -12,7 +12,7 @@
   <div class="citation">
     {% if include.style == "rich" %}
       <a
-        {% if citation.link %}
+        {% if citation.link and citation.link != "" %}
           href="{{ citation.link | relative_url | uri_escape }}"
         {% endif %}
         class="citation-image"
@@ -32,7 +32,7 @@
       {% include icon.html icon=type.icon %}
 
       <a
-        {% if citation.link %}
+        {% if citation.link and citation.link != "" %}
           href="{{ citation.link | relative_url | xml_escape }}"
         {% endif %}
         class="citation-title"
@@ -67,10 +67,15 @@
         <span class="citation-date">
           {{- citation.date | default: "[no date info]" | date: "%d %b %Y" -}}
         </span>
-        &nbsp;·&nbsp;
-        <span class="citation-id">
-          {{- citation.id | default: "[no id info]" -}}
-        </span>
+        {%- comment -%}
+          entries added by hand (papers with no DOI) have no id, so the
+          separator and the id span are both dropped rather than printing
+          a "[no id info]" placeholder
+        {%- endcomment -%}
+        {%- if citation.id and citation.id != "" -%}
+          &nbsp;·&nbsp;
+          <span class="citation-id">{{- citation.id -}}</span>
+        {%- endif -%}
       </div>
 
       {% if include.style == "rich" %}

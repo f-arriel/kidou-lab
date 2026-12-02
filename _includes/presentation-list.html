@@ -1,0 +1,78 @@
+{% comment %}
+  renders every entry in _presentations as a compact dated list.
+  each item is searchable/filterable by search.js:
+    - the presentation format renders as a .tag  ->  ?search="tag: 口頭発表"
+    - data-search carries year and scope tokens  ->  ?search=year-2024
+                                                     ?search=scope-international
+  formats are OR-matched against each other (they are tags); year and
+  scope are AND-matched (they are plain search terms), so a query like
+  year-2024 scope-international "tag: 口頭発表" narrows on all three.
+
+  usage:  {% include presentation-list.html %}
+  optional:  {% include presentation-list.html limit=5 %}
+
+  keep every liquid tag on ONE line in .md pages: jekyll-spaceship
+  pre-processes markdown before liquid runs and mangles split tags.
+  (this file is an include, so it is safe here.)
+{% endcomment %}
+
+{% assign talks = site.presentations | sort: "date" | reverse %}
+{% if include.limit %}
+  {% assign talks = talks | slice: 0, include.limit %}
+{% endif %}
+
+{% assign link = include.link | default: page.dir %}
+
+<div class="presentations">
+  {% for talk in talks %}
+    {% assign talk_year = talk.date | date: "%Y" %}
+    {% if talk.scope == "国際学会" %}
+      {% assign scope_token = "scope-international" %}
+    {% else %}
+      {% assign scope_token = "scope-domestic" %}
+    {% endif %}
+
+    <article class="presentation-item" data-search="year-{{ talk_year }} {{ scope_token }}">
+      <div class="presentation-date">
+        <span class="presentation-year">{{ talk_year }}</span>
+        <span class="presentation-day">{{ talk.date | date: "%-m.%-d" }}</span>
+      </div>
+
+      <div class="presentation-main">
+        <h3 class="presentation-title">{{ talk.title }}</h3>
+
+        {% if talk.authors.size > 0 %}
+          <div class="presentation-authors">{{ talk.authors | join: ", " }}</div>
+        {% endif %}
+
+        <div class="presentation-meta">
+          {% if talk.format %}
+            <a class="tag presentation-format" href="{{ link | relative_url }}?search=&quot;tag: {{ talk.format }}&quot;" data-tooltip="Show items with the tag &quot;{{ talk.format }}&quot;">{{ talk.format }}</a>
+          {% endif %}
+          {% if talk.scope %}
+            <span class="presentation-scope" data-scope="{{ scope_token }}">{{ talk.scope }}</span>
+          {% endif %}
+          {% if talk.conference %}
+            <span class="presentation-conference">{{ talk.conference }}</span>
+          {% endif %}
+          {% if talk.location %}
+            <span class="presentation-location">{{ talk.location }}</span>
+          {% endif %}
+        </div>
+
+        {% if talk.award and talk.award != "" %}
+          <div class="presentation-award">{% include icon.html icon="fa-solid fa-award" %} {{ talk.award }}</div>
+        {% endif %}
+
+        {% assign text = talk.content | strip %}
+        {% if text != "" %}
+          <div class="presentation-text">{{ text | markdownify }}</div>
+        {% endif %}
+
+        {% if talk.link and talk.link != "" %}
+          <a class="presentation-link" href="{{ talk.link }}">要旨・詳細 / Abstract</a>
+        {% endif %}
+      </div>
+    </article>
+  {% endfor %}
+</div>

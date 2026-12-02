@@ -352,8 +352,130 @@ collections:
                 widget: "image"
                 required: false
 
+      - label: "DOIなしの論文 / Papers without a DOI"
+        name: "sources_manual"
+        file: "_data/sources-manual.yaml"
+        fields:
+          - label: "論文 / Papers"
+            name: "sources"
+            widget: "list"
+            label_singular: "論文 / Paper"
+            summary: "{{fields.date}} — {{fields.title}}"
+            fields:
+              - label: "論文名 / Title"
+                name: "title"
+                widget: "string"
+              - label: "著者 / Authors"
+                name: "authors"
+                widget: "list"
+                field: { label: "著者 / Author", name: "author", widget: "string" }
+                hint: "一人ずつ追加してください。掲載順に並びます。"
+              - label: "掲載誌・出版元 / Publisher"
+                name: "publisher"
+                widget: "string"
+                required: false
+                hint: "例: 名古屋市立大学紀要、日本作物学会報"
+              - label: "発行日 / Date"
+                name: "date"
+                widget: "datetime"
+                format: "YYYY-MM-DD"
+                date_format: "YYYY-MM-DD"
+                time_format: false
+                hint: "年がリストの並び順に使われます。必ず入力してください。"
+              - label: "種別 / Type"
+                name: "type"
+                widget: "select"
+                default: "paper"
+                options:
+                  - { label: "論文 / Paper", value: "paper" }
+                  - { label: "著書 / Book", value: "book" }
+                  - { label: "記事・解説 / Article", value: "article" }
+                  - { label: "雑誌 / Journal", value: "journal" }
+                  - { label: "プレプリント / Preprint", value: "preprint" }
+              - label: "リンク / Link"
+                name: "link"
+                widget: "string"
+                required: false
+                hint: "任意。PDFや掲載ページのURL"
+              - label: "図 / Representative figure"
+                name: "image"
+                widget: "image"
+                required: false
+
   # -----------------------------------------------------------
-  # 8. SITE PAGES  ->  index.md, research/, team/, contact/, ...
+  # 8. CONFERENCE PRESENTATIONS  ->  _presentations/*.md
+  # -----------------------------------------------------------
+  - name: "presentations"
+    label: "学会発表 / Presentations"
+    label_singular: "発表 / Presentation"
+    folder: "_presentations"
+    create: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    extension: "md"
+    format: "yaml-frontmatter"
+    identifier_field: "title"
+    view_groups:
+      - label: "発表形式 / Format"
+        field: "format"
+      - label: "国内・国際 / Scope"
+        field: "scope"
+    fields:
+      - label: "演題 / Title"
+        name: "title"
+        widget: "string"
+      - label: "発表者 / Authors"
+        name: "authors"
+        widget: "list"
+        field: { label: "発表者 / Author", name: "author", widget: "string" }
+        hint: "一人ずつ追加してください。発表順に並びます。"
+      - label: "学会名 / Conference"
+        name: "conference"
+        widget: "string"
+        hint: "例: 日本植物生理学会 第65回年会"
+      - label: "開催地 / Location"
+        name: "location"
+        widget: "string"
+        required: false
+        hint: "例: 神戸、オンライン、Cairns, Australia"
+      - label: "発表日 / Date"
+        name: "date"
+        widget: "datetime"
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+      - label: "発表形式 / Format"
+        name: "format"
+        widget: "select"
+        default: "口頭発表"
+        options:
+          - { label: "口頭発表 / Oral", value: "口頭発表" }
+          - { label: "ポスター発表 / Poster", value: "ポスター発表" }
+          - { label: "招待講演 / Invited", value: "招待講演" }
+          - { label: "基調講演 / Keynote", value: "基調講演" }
+      - label: "国内・国際 / Scope"
+        name: "scope"
+        widget: "select"
+        default: "国内学会"
+        options:
+          - { label: "国内学会 / Domestic", value: "国内学会" }
+          - { label: "国際学会 / International", value: "国際学会" }
+      - label: "受賞 / Award"
+        name: "award"
+        widget: "string"
+        required: false
+        hint: "任意。例: 優秀ポスター賞"
+      - label: "関連リンク / Link"
+        name: "link"
+        widget: "string"
+        required: false
+        hint: "任意。要旨集や学会ページのURL"
+      - label: "補足 / Notes"
+        name: "body"
+        widget: "markdown"
+        required: false
+
+  # -----------------------------------------------------------
+  # 9. SITE PAGES  ->  index.md, research/, team/, contact/, ...
   #    Body is a plain textarea on purpose: these pages contain
   #    raw HTML and Liquid tags that a rich-text editor would break.
   # -----------------------------------------------------------
@@ -399,6 +521,19 @@ collections:
       - label: "業績ページ / Publications page"
         name: "projects"
         file: "projects/index.md"
+        fields:
+          - { label: "ページ名 / Page title", name: "title", widget: "string" }
+          - label: "ナビ設定 / Navigation"
+            name: "nav"
+            widget: "object"
+            fields:
+              - { label: "並び順 / Order", name: "order", widget: "number", value_type: "int" }
+              - { label: "説明 / Tooltip", name: "tooltip", widget: "string", required: false }
+          - { label: "本文 / Body (HTML + Markdown)", name: "body", widget: "text" }
+
+      - label: "学会発表ページ / Presentations page"
+        name: "presentations_page"
+        file: "presentations/index.md"
         fields:
           - { label: "ページ名 / Page title", name: "title", widget: "string" }
           - label: "ナビ設定 / Navigation"

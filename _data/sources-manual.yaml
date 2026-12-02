@@ -16,11 +16,75 @@
 # ---------------------------------------------------------------
 
 sources:
-  - title: 論文例
+  - title: 植物の環境シグナル応答遺伝子の解析
     authors:
       - 木藤新一郎
-    publisher: ''
-    date: 2026-12-02
+    publisher: 遺伝子発現研究法、学会出版センター
+    date: 2000-03-10
+    type: book
+    link: ''
+    image: ''
+  - title: タンパク質発現系ー大腸菌
+    authors:
+      - 木藤新一郎
+    publisher: 遺伝子発現研究法、学会出版センター
+    date: 2000-03-10
+    type: book
+    link: ''
+    image: ''
+  - title: 遺伝子発現系のコンピューター解析
+    authors:
+      - 木藤新一郎
+    publisher: 遺伝子発現研究法、学会出版センター
+    date: 2000-03-10
+    type: book
+    link: ''
+    image: ''
+  - title: ペプチド鎖伸長因子EF-1αでみた真核生物の進化と分類
+    authors:
+      - 木藤新一郎
+    publisher: 細胞育種実験施設フォーラム
+    date: 1996-03-31
+    type: article
+    link: 'No.7:  28-33.'
+    image: ''
+  - title: オオムギの寒冷応答と花芽形成機構
+    authors:
+      - 木藤新一郎
+    publisher: 細胞育種実験施設フォーラム
+    date: 1997-03-31
+    type: article
+    link: 'No.8:  5-7.'
+    image: ''
+  - title: 春化制御因子VRN2の活性化を制御する因子の単離・同定
+    authors:
+      - 木藤新一郎
+    publisher: 大学活性化経費研究成果報告書
+    date: 2004-03-31
+    type: article
+    link: 167-170.
+    image: ''
+  - title: 植物の低温耐性研究〜オオムギが低温に耐えるしくみを解き明かす〜
+    authors:
+      - 木藤新一郎
+    publisher: 研究現場発　中部経済新聞
+    date: 2019-08-14
+    type: article
+    link: ''
+    image: ''
+  - title: A 23kDa barley protein is up-regulated by sugars  at various developmental stages.
+    authors:
+      - Oikawa, A and Kidou, S.
+    publisher: Proceedings of 10th International Congress of SABRAO Tsukuba
+    date: 2005-12-10
+    type: paper
+    link: ''
+    image: ''
+  - title: Molecular mechanism underlying unstable inheritance of morphological changes in transgenic tobacco plants expressing Arabidopsis small GTP-binding proteins.
+    authors:
+      - Uchimiya, H., Anai, T., Kidou, S., Fujii, N., Ueda, T. and Aspuria, E. T.
+    publisher: Proceedings of the US-Japanease joint meeting on Modification of Gene Expression  and Non-Mendelian Inheritance.
+    date: 1995-12-10
     type: paper
     link: ''
     image: ''

@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------
+#  DOI のない学術論文 / Publications without a DOI
+#
+#  Edit through /admin  ->  業績 / Publications  ->  DOIなしの論文
+#
+#  _cite picks this file up automatically (it globs _data/sources*.*)
+#  and passes each entry straight through to _data/citations.yaml.
+#  No Manubot lookup happens, because there is no DOI to look up —
+#  so every field you want shown must be filled in here by hand.
+#
+#  These entries appear in the SAME list as the DOI publications on
+#  the 業績 page, sorted into the right year automatically.
+#
+#  Leave as `sources: []` if there are no entries yet. Do not delete
+#  the `sources:` key — the file must not be empty.
+# ---------------------------------------------------------------
+
+sources:
+  - title: "オオムギ低温誘導性タンパク質の生化学的解析"
+    authors:
+      - "木藤 新一郎"
+      - "加藤 太一"
+    publisher: "名古屋市立大学紀要"
+    date: "2015-03-31"
+    type: "paper"
+    link: ""

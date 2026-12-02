@@ -1,0 +1,35 @@
+{% comment %}
+  format / scope / year filter bar for the 学会発表 page.
+  builds itself from whatever is actually in _presentations, so adding a
+  new format in the CMS needs no template edit.
+{% endcomment %}
+
+{% assign link = include.link | default: page.dir %}
+{% assign formats = site.presentations | map: "format" | compact | array_filter | uniq | sort %}
+{% assign scopes = site.presentations | map: "scope" | compact | array_filter | uniq | sort %}
+{% assign year_groups = site.presentations | group_by_exp: "talk", "talk.date | date: '%Y'" | sort: "name" | reverse %}
+
+{% if formats.size > 0 %}
+  <div class="tags presentation-filter">
+    {% for format in formats %}
+      <a class="tag" href="{{ link | relative_url }}?search=&quot;tag: {{ format }}&quot;" data-tooltip="Show items with the tag &quot;{{ format }}&quot;">{{ format }}</a>
+    {% endfor %}
+  </div>
+{% endif %}
+
+{% if scopes.size > 0 %}
+  <div class="tags presentation-filter">
+    {% for scope in scopes %}
+      {% if scope == "国際学会" %}{% assign token = "scope-international" %}{% else %}{% assign token = "scope-domestic" %}{% endif %}
+      <a class="tag" href="{{ link | relative_url }}?search={{ token }}" data-tooltip="{{ scope }}のみ表示 / Show {{ scope }} only">{{ scope }}</a>
+    {% endfor %}
+  </div>
+{% endif %}
+
+{% if year_groups.size > 0 %}
+  <div class="tags presentation-filter presentation-filter-years">
+    {% for group in year_groups %}
+      <a class="tag tag-year" href="{{ link | relative_url }}?search=year-{{ group.name }}" data-tooltip="{{ group.name }}年の発表 / {{ group.name }} presentations">{{ group.name }} <span class="tag-count">{{ group.items.size }}</span></a>
+    {% endfor %}
+  </div>
+{% endif %}

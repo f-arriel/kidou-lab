@@ -1,7 +1,7 @@
 ---
 title: アクセス / Contact
 nav:
-  order: 6
+  order: 7
   tooltip: 
 ---
 

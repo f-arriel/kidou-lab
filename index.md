@@ -1,9 +1,6 @@
----
----
-
 <div class="home-hero">
   <h1 class="home-hero-title">木藤研 - Kidou Lab</h1>
-  <p class="home-hero-subtitle">植物生命科学 - Plant Physiology and Molecular Biology</p>
+  <p class="home-hero-subtitle">植物分子生理学研究室 - Plant Physiology and Molecular Biology</p>
 </div>
 
 {% include section.html %}

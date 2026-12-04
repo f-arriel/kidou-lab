@@ -1,3 +1,6 @@
+---
+---
+
 <div class="home-hero">
   <h1 class="home-hero-title">木藤研 - Kidou Lab</h1>
   <p class="home-hero-subtitle">植物分子生理学研究室 - Plant Physiology and Molecular Biology</p>
@@ -80,7 +83,7 @@ Barley is not only used as a main ingredient in beer and whiskey, but is also en
             <li class="home-pub-item">
               <span class="home-pub-date">{{ pub.date | date: "%Y" }}</span>
               <span class="home-pub-main">
-                <a class="home-pub-title" href="{{ pub.link }}">{{ pub.title }}</a>
+                {% if pub.link and pub.link != "" %}<a class="home-pub-title" href="{{ pub.link }}">{{ pub.title }}</a>{% else %}<span class="home-pub-title">{{ pub.title }}</span>{% endif %}
                 <span class="home-pub-meta">
                   {{ pub.authors | array_carve: 2 | join: ", " }}
                   {% if pub.publisher %}·&nbsp;<em>{{ pub.publisher }}</em>{% endif %}
